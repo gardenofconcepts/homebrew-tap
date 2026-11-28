@@ -1,6 +1,6 @@
 cask "linkerbell" do
-  version "1.0.0"
-  sha256 "86a2dc6bd26c31d3f58ccdcc1a868e5b5f78441b47d356e985aa5abfa04ea76e"
+  version "1.1.0"
+  sha256 "d4951971a092576c0ca5da1b31a5ca5c429962302ba6a8943f32b9b9f73c662a"
 
   url "https://github.com/gardenofconcepts/linkerbell/releases/download/v#{version}/LinkerBell-#{version}.dmg"
   name "LinkerBell"
@@ -9,12 +9,12 @@ cask "linkerbell" do
 
   livecheck do
     url "https://linkerbell.app/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "LinkerBell.app"
 
