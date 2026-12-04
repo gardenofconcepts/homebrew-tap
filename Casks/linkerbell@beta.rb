@@ -1,6 +1,6 @@
 cask "linkerbell@beta" do
-  version "1.3.0"
-  sha256 "bf646400d9755440c0e7c6e315a1e61c686c3392ddd5d65de02818139866af0a"
+  version "1.3.1"
+  sha256 "dd60341efd374e168eda2eee1944f967d7bf3ff75d0ada12ae05ed5e49616c0f"
 
   url "https://github.com/gardenofconcepts/linkerbell/releases/download/v#{version}/LinkerBell-#{version}.dmg"
   name "LinkerBell Beta"
